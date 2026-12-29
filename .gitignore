@@ -9,6 +9,6 @@ override.tf
 override.tf.json
 *_override.tf
 *_override.tf.json
-secret*.tfvarss
+secret*.tfvars
 hello.txt
 .DS_Store
